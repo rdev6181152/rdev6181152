@@ -21,6 +21,7 @@
 
 | Repository | Focus | Scope |
 | :--- | :--- | :--- |
+| [**non-newtonian-fluidized-bed-toolkit**](https://github.com/rdev6181152/non-newtonian-fluidized-bed-toolkit) | Open-Source Python CFD & Rheology Library (`pytest` CI + ANSYS Fluent C UDF) | Papanastasiou Herschel–Bulkley & 4-model rheology fitting, Euler–Euler drag closures (Huilin–Gidaspow, Renaud–Mauret–Chhabra), modified Ergun $U_{mf}$ & 3-phase Y-collector metrics |
 | [**MTP-Project**](https://github.com/rdev6181152/MTP-Project) | Multiphase Non-Newtonian CFD (M.Tech. Thesis) | ANSYS Fluent modeling of 3-phase fluidized-bed hydrodynamics & internal Y-shaped collector |
 | [**iitg-research-internships-by-domain**](https://github.com/rdev6181152/iitg-research-internships-by-domain) | Global & Indian Research Internships (UG & Master's) | Branch-wise directory across all **11 IITG Departments & 6 Schools** with airfare/eligibility tags |
 | [**india-domain-research-internships**](https://github.com/rdev6181152/india-domain-research-internships) | Domestic (India) Research Internships | IIT/IISc/IISER portal calendar + CSIR, ISRO, DRDO, PSU & corporate R&D guides by domain |
@@ -30,7 +31,7 @@
 ---
 
 ### Technical Toolkit
-- **CFD, Simulation & Programming:** `ANSYS Fluent` · `Multiphase Flow (Euler–Euler / VOF)` · `Non-Newtonian Rheology` · `Aspen Plus` · `MATLAB` · `Python` · `RTMI / IP-21`
+- **CFD, Simulation & Programming:** `ANSYS Fluent (Euler–Euler / VOF / C UDFs)` · `Non-Newtonian Rheology` · `Python (NumPy / SciPy / Matplotlib / pytest)` · `Aspen Plus` · `MATLAB` · `GitHub Actions CI` · `RTMI / IP-21`
 - **Process Engineering & Safety:** `PFD & P&ID` · `Material & Energy Balances` · `HAZOP / HIRA` · `MOC & PSSR` · `Heat Exchanger & Distillation Design` · `Plant Debottlenecking`
 
 ---
